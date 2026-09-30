@@ -2,6 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Elena Resting-State MEG Pilot Dataset",
+  "description": "A pilot resting-state magnetoencephalography (MEG) dataset organized in BIDS format. The resolved DOI record for the dataset describes it as a drug-resistant epilepsy resting-state MEG-MRI collection. The data were converted and structured with MNE-BIDS.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -10,6 +11,27 @@
     "Antonio Ivano Triggiani": {},
     "Afnan Jawata": {}
   },
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "BIDS"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008462.v1.0.2",
@@ -38,13 +60,13 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "Structural MRI Dataset",
   "modalities": [
     "anat",
     "meg"
   ],
-  "resource_type_specific": "Structural MRI Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "495 KB (121 files)"
   ],
   "formats": [
     ".DS_Store",
@@ -75,24 +97,6 @@
     ".tsv",
     ".txt",
     ".vc"
-  ],
-  "description": "This dataset comprises pilot resting-state MEG recordings, along with an accompanying structural (anatomical) MRI, collected to evaluate acquisition and organization procedures under the BIDS standard. It is intended to support methodological development and validation of MEG data processing pipelines. The data were organized using MNE-BIDS.",
-  "keywords": [
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "magnetoencephalography"
-    },
-    {
-      "term": "BIDS"
-    },
-    {
-      "term": "pilot study"
-    }
   ],
   "source_hash": "4e310e2e63cd7bad60d925be3eeee595521267638e7fa5da39fcd5f4e5bd6b53"
 }
