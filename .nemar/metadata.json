@@ -1,102 +1,33 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "dataset_id": "on008462",
+  "source": "openneuro",
+  "source_id": "ds008462",
   "title": "Elena Resting-State MEG Pilot Dataset",
-  "description": "A pilot resting-state magnetoencephalography (MEG) dataset organized in BIDS format. The resolved DOI record for the dataset describes it as a drug-resistant epilepsy resting-state MEG-MRI collection. The data were converted and structured with MNE-BIDS.",
-  "license": "CC0",
-  "dataset_type": "raw",
   "authors": {
     "Elena Hayday": {},
     "Sara Inati": {},
     "Antonio Ivano Triggiani": {},
-    "Afnan Jawata": {}
+    "Afnan Jawata": {},
+    "Jeff Stout": {}
   },
-  "keywords": [
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    },
-    {
-      "term": "BIDS"
-    }
-  ],
+  "license": "CC0",
+  "dataset_type": "raw",
   "related_identifiers": [
     {
-      "identifier": "10.18112/openneuro.ds008462.v1.0.2",
+      "identifier": "10.18112/openneuro.ds008462.v1.1.3",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on008462",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on008462",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21105/joss.01896",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1038/sdata.2018.110",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "Structural MRI Dataset",
-  "modalities": [
+  "pipeline_stage": "seeded",
+  "bids_version": "1.9.0",
+  "recording_modality": [
     "anat",
     "meg"
   ],
-  "sizes": [
-    "495 KB (121 files)"
-  ],
-  "formats": [
-    ".DS_Store",
-    ".acq",
-    ".bak",
-    ".cfg",
-    ".cls",
-    ".de",
-    ".dip",
-    ".ds/BadChannels",
-    ".ds/VirtualChannels",
-    ".ds/__BadChannels",
-    ".eeg",
-    ".gz",
-    ".hc",
-    ".hdm",
-    ".hist",
-    ".infods",
-    ".json",
-    ".lock",
-    ".md",
-    ".meg4",
-    ".mrk",
-    ".newds",
-    ".res4",
-    ".segments",
-    ".shape",
-    ".tsv",
-    ".txt",
-    ".vc"
-  ],
-  "source_hash": "4e310e2e63cd7bad60d925be3eeee595521267638e7fa5da39fcd5f4e5bd6b53"
+  "datatypes": [
+    "anat",
+    "meg"
+  ]
 }
