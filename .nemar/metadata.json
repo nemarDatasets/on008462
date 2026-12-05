@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "dataset_id": "on008462",
-  "source": "openneuro",
-  "source_id": "ds008462",
+  "pipeline_stage": "enriched",
   "title": "Elena Resting-State MEG Pilot Dataset",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Elena Hayday": {},
     "Sara Inati": {},
@@ -11,23 +11,100 @@
     "Afnan Jawata": {},
     "Jeff Stout": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008462.v1.1.3",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008462",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008462",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/sdata.2018.110",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.9.0",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "anat",
     "meg"
   ],
-  "datatypes": [
-    "anat",
-    "meg"
-  ]
+  "resource_type_specific": "Structural MRI Dataset",
+  "sizes": [
+    "24.94 GB (564 files)"
+  ],
+  "formats": [
+    ".DS_Store",
+    ".acq",
+    ".bak",
+    ".cfg",
+    ".cls",
+    ".de",
+    ".dip",
+    ".ds/BadChannels",
+    ".ds/VirtualChannels",
+    ".ds/__BadChannels",
+    ".eeg",
+    ".gz",
+    ".hc",
+    ".hdm",
+    ".hist",
+    ".infods",
+    ".json",
+    ".lock",
+    ".md",
+    ".meg4",
+    ".mrk",
+    ".newds",
+    ".res4",
+    ".segments",
+    ".shape",
+    ".tsv",
+    ".txt",
+    ".vc",
+    ".yml"
+  ],
+  "description": "A pilot resting-state magnetoencephalography (MEG) and structural MRI dataset from individuals with drug-resistant epilepsy (OpenNeuro release title: Drug-Resistant Epilepsy Resting-State MEG-MRI Dataset). It provides raw resting-state MEG recordings together with anatomical MRI, organized in BIDS format using MNE-BIDS (MEG-BIDS specification), and is released under a CC0 license for open reuse. The primary modality is MEG, with anatomical MRI provided for source localization and coregistration.",
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "BIDS"
+    },
+    {
+      "term": "drug-resistant epilepsy"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "MRI"
+    }
+  ],
+  "source_hash": "4e310e2e63cd7bad60d925be3eeee595521267638e7fa5da39fcd5f4e5bd6b53"
 }
