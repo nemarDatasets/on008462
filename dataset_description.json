@@ -1,26 +1,29 @@
 {
-  "Name": "Elena Resting-State MEG Pilot Dataset",
-  "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
   "Authors": [
     "Elena Hayday",
     "Sara Inati",
     "Antonio Ivano Triggiani",
-    "Afnan Jawata"
+    "Afnan Jawata",
+    "Jeff Stout"
   ],
+  "BIDSVersion": "1.9.0",
+  "DatasetDOI": "10.82901/nemar.on008462",
+  "DatasetType": "raw",
   "GeneratedBy": [
     {
+      "CodeURL": "https://mne.tools/mne-bids/",
       "Name": "MNE-BIDS",
-      "Version": "0.18.0",
-      "CodeURL": "https://mne.tools/mne-bids/"
+      "Version": "0.18.0"
     }
   ],
-  "DatasetDOI": "10.82901/nemar.on008462",
   "License": "CC0",
+  "Name": "Elena Resting-State MEG Pilot Dataset",
   "SourceDatasets": [
     {
-      "DOI": "doi:10.18112/openneuro.ds008462.v1.0.2"
+      "DOI": "doi:10.18112/openneuro.ds008462.v1.1.3",
+      "URL": "https://openneuro.org/datasets/ds008462/versions/1.1.3",
+      "Version": "1.1.3"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "2.0.0"
 }
